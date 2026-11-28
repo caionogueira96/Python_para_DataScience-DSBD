@@ -1,0 +1,6 @@
+# Estrutura while
+contador = 1 # inicia a variável contador com o valor 1
+
+while contador <= 5: # loop while que continua enquanto contador for menor ou igual a 5
+    print(f"Contador: {contador}") # exibe o valor atual do contador usando f-string para formatação da saída.
+    contador += 1 # incrementa o valor do contador em 1 a cada iteração do loop
